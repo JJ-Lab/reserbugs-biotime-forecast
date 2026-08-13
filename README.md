@@ -1,5 +1,7 @@
 # reserBUGS–BioTIME forecasting analysis
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21916497.svg)](https://doi.org/10.5281/zenodo.21916497)
+
 Reproducible forecasting and analysis workflow for the manuscript:
 
 **reserBUGS: A reservoir computing framework for probabilistic forecasting of ecological abundance time series**
