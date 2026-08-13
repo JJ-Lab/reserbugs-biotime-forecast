@@ -206,15 +206,7 @@ A stable series-specific random seed is constructed from the series identifier s
 
 ### `src/metrics.py`
 
-This module calculates the forecast-evaluation quantities used by the pipeline. These include:
-
-- basic absolute and squared errors;
-- Type-S error;
-- Type-M error;
-- Continuous Ranked Probability Score (CRPS);
-- Dawid-Sebastiani score (DSS);
-- interval score; and
-- descriptive characteristics of the predictive distributions used in the forecast-reliability analyses.
+This module provides the forecast-evaluation metrics and diagnostic quantities used in the analyses, including Type-M error and probabilistic measures such as the Continuous Ranked Probability Score (CRPS).
 
 ### `src/models/`
 
