@@ -1,0 +1,69 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+
+title: "reserBUGS–BioTIME forecasting analysis"
+type: software
+
+authors:
+  - family-names: "Muñoz Mohedano"
+    given-names: "Miguel A."
+    orcid: "https://orcid.org/0000-0001-6114-4460"
+
+  - family-names: "Galeano"
+    given-names: "Javier"
+    orcid: "https://orcid.org/0000-0003-0706-4317"
+
+  - family-names: "Pastor"
+    given-names: "Juan Manuel"
+    orcid: "https://orcid.org/0000-0002-1067-3642"
+
+  - family-names: "de Aledo"
+    given-names: "Julia G."
+    orcid: "https://orcid.org/0000-0001-9065-9316"
+
+  - family-names: "Bartomeus"
+    given-names: "Ignasi"
+    orcid: "https://orcid.org/0000-0001-7893-4389"
+
+  - family-names: "Allen-Perkins"
+    given-names: "Alfonso"
+    orcid: "https://orcid.org/0000-0003-3547-2190"
+
+repository-code: "https://github.com/JJ-Lab/reserbugs-biotime-forecast"
+license: "BSD-3-Clause"
+version: "1.0.0"
+date-released: "2026-08-13"
+
+abstract: >-
+  Reproducible forecasting and analysis workflow for evaluating reserBUGS
+  on BioTIME insect abundance time series. The repository contains the
+  study-specific code used to prepare the BioTIME data, run forecasting
+  models, evaluate forecast performance, and reproduce the figures and
+  numerical summaries reported in the associated manuscript.
+
+keywords:
+  - ecological forecasting
+  - reservoir computing
+  - BioTIME
+  - insect abundance
+  - time series
+  - probabilistic forecasting
+  - reproducibility
+
+preferred-citation:
+  type: article
+  title: "reserBUGS: A reservoir computing framework for probabilistic forecasting of ecological abundance time series"
+  authors:
+    - family-names: "Mohedano-Muñoz"
+      given-names: "Miguel A."
+    - family-names: "Galeano"
+      given-names: "Javier"
+    - family-names: "Pastor"
+      given-names: "Juan M."
+    - family-names: "de Aledo"
+      given-names: "Julia G."
+    - family-names: "Bartomeus"
+      given-names: "Ignasi"
+    - family-names: "Allen-Perkins"
+      given-names: "Alfonso"
+  year: 2026
