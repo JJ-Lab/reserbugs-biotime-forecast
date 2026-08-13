@@ -28,21 +28,6 @@ The Basic Reservoir uses historical abundance dynamics, whereas the Full Reservo
 
 For the main analyses, probabilistic forecasts are represented by ensembles of 500 trajectories. Forecast performance is evaluated using magnitude-based and probabilistic metrics, including Type-M error, CRPS, Dawid-Sebastiani score (DSS), and interval score.
 
-## Software environment
-
-The analyses were conducted in Python 3.12.13. Two Conda environment files
-are provided:
-
-- `environment.yml`: a portable environment containing the direct dependencies required to reproduce the analyses.
-- `environment_full.yml`: a complete snapshot of the software environment used for the study, including transitive dependencies and exact package builds.
-
-For most users, we recommend creating the environment with:
-
-```bash
-conda env create -f environment.yml
-conda activate reserbugs-biotime-forecast
-```
-
 ## Repository structure
 
 The main components of the repository are:
@@ -403,24 +388,23 @@ The exact figure numbering may change during manuscript revision; the filenames 
 
 ## Software environment
 
-The manuscript analyses were conducted in Python 3.12.13. The repository includes:
+The analyses were conducted in Python 3.12.13. Two Conda environment files are provided to facilitate reproducibility:
 
-```text
-environment.yml
-```
+- `environment.yml`: a portable environment containing the direct dependencies required to reproduce the analyses.
+- `environment_full.yml`: a complete snapshot of the software environment used for the study, including transitive dependencies and exact package builds.
 
-which specifies the software environment used for reproducibility.
-
-Create and activate the environment with Conda, for example:
+For most users, we recommend creating and activating the portable environment with:
 
 ```bash
 conda env create -f environment.yml
-conda activate <environment-name>
+conda activate reserbugs-biotime-forecast
 ```
 
-The study uses scientific Python packages including NumPy, pandas, SciPy, scikit-learn, statsmodels, pmdarima, quantile-forest, Matplotlib, and seaborn, together with the reservoir-computing dependencies required by the model implementations.
+The environment includes the main scientific Python packages used in the study, including NumPy, pandas, SciPy, scikit-learn, statsmodels, pmdarima, quantile-forest, Matplotlib, seaborn, ReservoirPy, and reserBUGS.
 
-For the NDVI retrieval workflow, install `reserBUGS` as indicated by the script and configure NASA Earthdata authentication.
+The `environment_full.yml` file is provided for users who require an exact record of the original software environment used to perform the analyses.
+
+The NDVI retrieval workflow additionally requires NASA Earthdata authentication to access MODIS data.
 
 ## Data notes
 
@@ -449,14 +433,6 @@ Manuscript:
 
 > Mohedano-Muñoz, M. A., Galeano, J., Pastor, J. M., de Aledo, J. G., Bartomeus, I., & Allen-Perkins, A. *reserBUGS: A reservoir computing framework for probabilistic forecasting of ecological abundance time series.*
 
-Study code:
-
-https://github.com/JJ-Lab/biotime_data_test
-
-Archived version:
-
-https://zenodo.org/records/19728309
-
 
 ## Citation
 
@@ -464,8 +440,6 @@ If you use this repository, please cite both the associated manuscript and the a
 
 ## License
 
-The source code in this repository is distributed under the BSD 3-Clause
-License. See the `LICENSE` file for details.
+The source code in this repository is distributed under the BSD 3-Clause License. See the `LICENSE` file for details.
 
-Third-party datasets and externally retrieved environmental data are subject
-to their respective licenses and terms of use.
+Third-party datasets and externally retrieved environmental data are subject to their respective licenses and terms of use.
